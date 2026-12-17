@@ -1,7 +1,7 @@
 # FireWeaver
 
-LLM-driven network-wide firewall policy synthesis with header-space verification and capacity-aware rule placement,
-validated in an emulated multi-router testbed.
+Code and data for translating natural-language firewall intents into a verified, capacity-feasible
+network-wide ACL deployment.
 
 Natural-language security intents are translated one sentence at a time into typed objects by a local LLM
 (Qwen3-8B Q4_K_M via llama.cpp), compiled deterministically into a zone-level first-match policy, split into
@@ -24,7 +24,6 @@ over source/destination address, protocol and port on every equal-cost path. The
 | `emulation/emu_run.py`, `code/emu_prepare.py` | per-scenario testbed runs |
 | `data/scenarios/` | the 60 FireWeaver-Bench scenarios (intents, natural language, ground truth, zones) |
 | `results/` | all result files used in the paper |
-| `figure_src/`, `figures/` | figure generators and figures |
 
 ## Data sources (redistributed unchanged, with attribution)
 * Internet Topology Zoo, Knight et al., IEEE JSAC 2011: not redistributed; the scenarios store the links they use. To regenerate the scenarios, clone the mirror: `git clone https://github.com/sk2/topologyzoo data/topologyzoo`
